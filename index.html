@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Proleap Academy</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#blogs">Blogs</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div id="formContainer">
+            <h2>Registration Form</h2>
+            <form id="registrationForm">
+                <div>
+                    <!--<label for="firstName">First Name:</label>-->
+                    <input type="text" id="firstName" name="firstName" placeholder="First Name" required>
+                </div>
+                
+                <div>
+                    <!--<label for="lastName">Last Name:</label>-->
+                    <input type="text" id="lastName" name="lastName" placeholder="Last Name" required>
+                </div>
+                
+                <div>
+                    <!--<label for="username">Username:</label>-->
+                    <input type="text" id="username" name="username" placeholder="Username" required>
+                </div>
+                
+                <div>
+                    <!--<label for="email">Email:</label>-->
+                    <input type="email" id="email" name="email" placeholder="Email" required>
+                </div>
+                
+                <div>
+                    <!--<label for="password">Password:</label>-->
+                    <input type="password" id="password" name="password" placeholder="Password" required>
+                </div>
+                
+                <button type="submit">Register</button>
+            </form>
+        </div>
+
+        <div id="welcomeMessage" class="hidden">
+            <h2>Welcome onboard!</h2>
+            <div id="userDetails"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
